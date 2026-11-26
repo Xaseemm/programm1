@@ -1,0 +1,10 @@
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Calculator test\Calculator test\bin\Debug\Calculator test.exe.config
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Calculator test\Calculator test\bin\Debug\Calculator test.exe
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Calculator test\Calculator test\bin\Debug\Calculator test.pdb
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Calculator test\Calculator test\obj\Debug\Calculator test.csproj.AssemblyReference.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Calculator test\Calculator test\obj\Debug\Calculator_test.Form1.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Calculator test\Calculator test\obj\Debug\Calculator_test.Properties.Resources.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Calculator test\Calculator test\obj\Debug\Calculator test.csproj.GenerateResource.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Calculator test\Calculator test\obj\Debug\Calculator test.csproj.CoreCompileInputs.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Calculator test\Calculator test\obj\Debug\Calculator test.exe
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Calculator test\Calculator test\obj\Debug\Calculator test.pdb

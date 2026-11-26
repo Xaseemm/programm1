@@ -1,0 +1,10 @@
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Head of the Hei\Head of the Hei\bin\Debug\Head of the Hei.exe.config
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Head of the Hei\Head of the Hei\bin\Debug\Head of the Hei.exe
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Head of the Hei\Head of the Hei\bin\Debug\Head of the Hei.pdb
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Head of the Hei\Head of the Hei\obj\Debug\Head of the Hei.csproj.AssemblyReference.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Head of the Hei\Head of the Hei\obj\Debug\Head_of_the_Hei.Form1.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Head of the Hei\Head of the Hei\obj\Debug\Head_of_the_Hei.Properties.Resources.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Head of the Hei\Head of the Hei\obj\Debug\Head of the Hei.csproj.GenerateResource.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Head of the Hei\Head of the Hei\obj\Debug\Head of the Hei.csproj.CoreCompileInputs.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Head of the Hei\Head of the Hei\obj\Debug\Head of the Hei.exe
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Head of the Hei\Head of the Hei\obj\Debug\Head of the Hei.pdb

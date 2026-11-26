@@ -1,0 +1,10 @@
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Animal form\Animal form\bin\Debug\Animal form.exe.config
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Animal form\Animal form\bin\Debug\Animal form.exe
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Animal form\Animal form\bin\Debug\Animal form.pdb
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Animal form\Animal form\obj\Debug\Animal form.csproj.AssemblyReference.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Animal form\Animal form\obj\Debug\Animal_form.Form1.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Animal form\Animal form\obj\Debug\Animal_form.Properties.Resources.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Animal form\Animal form\obj\Debug\Animal form.csproj.GenerateResource.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Animal form\Animal form\obj\Debug\Animal form.csproj.CoreCompileInputs.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Animal form\Animal form\obj\Debug\Animal form.exe
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Animal form\Animal form\obj\Debug\Animal form.pdb

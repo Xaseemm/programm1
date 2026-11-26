@@ -1,0 +1,10 @@
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\john rod\john rod\bin\Debug\john rod.exe.config
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\john rod\john rod\bin\Debug\john rod.exe
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\john rod\john rod\bin\Debug\john rod.pdb
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\john rod\john rod\obj\Debug\john rod.csproj.AssemblyReference.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\john rod\john rod\obj\Debug\john_rod.Form1.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\john rod\john rod\obj\Debug\john_rod.Properties.Resources.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\john rod\john rod\obj\Debug\john rod.csproj.GenerateResource.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\john rod\john rod\obj\Debug\john rod.csproj.CoreCompileInputs.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\john rod\john rod\obj\Debug\john rod.exe
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\john rod\john rod\obj\Debug\john rod.pdb

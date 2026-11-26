@@ -1,0 +1,9 @@
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\zadachabank\zadachabank\bin\Debug\zadachabank.exe.config
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\zadachabank\zadachabank\bin\Debug\zadachabank.exe
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\zadachabank\zadachabank\bin\Debug\zadachabank.pdb
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\zadachabank\zadachabank\obj\Debug\zadachabank.csproj.AssemblyReference.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\zadachabank\zadachabank\obj\Debug\zadachabank.Properties.Resources.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\zadachabank\zadachabank\obj\Debug\zadachabank.csproj.GenerateResource.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\zadachabank\zadachabank\obj\Debug\zadachabank.csproj.CoreCompileInputs.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\zadachabank\zadachabank\obj\Debug\zadachabank.exe
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\zadachabank\zadachabank\obj\Debug\zadachabank.pdb

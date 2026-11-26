@@ -1,0 +1,11 @@
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\JJS\JJS\bin\Debug\JJS.exe.config
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\JJS\JJS\bin\Debug\JJS.exe
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\JJS\JJS\bin\Debug\JJS.pdb
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\JJS\JJS\obj\Debug\JJS.csproj.AssemblyReference.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\JJS\JJS\obj\Debug\JJS.Form1.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\JJS\JJS\obj\Debug\JJS.Properties.Resources.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\JJS\JJS\obj\Debug\JJS.csproj.GenerateResource.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\JJS\JJS\obj\Debug\JJS.csproj.CoreCompileInputs.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\JJS\JJS\obj\Debug\JJS.exe
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\JJS\JJS\obj\Debug\JJS.pdb
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\JJS\JJS\obj\Debug\JJS.Form2.resources

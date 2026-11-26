@@ -1,0 +1,7 @@
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\stand jojo\stand jojo\bin\Debug\stand jojo.exe.config
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\stand jojo\stand jojo\bin\Debug\stand jojo.exe
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\stand jojo\stand jojo\bin\Debug\stand jojo.pdb
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\stand jojo\stand jojo\obj\Debug\stand jojo.csproj.AssemblyReference.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\stand jojo\stand jojo\obj\Debug\stand jojo.csproj.CoreCompileInputs.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\stand jojo\stand jojo\obj\Debug\stand jojo.exe
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\stand jojo\stand jojo\obj\Debug\stand jojo.pdb

@@ -1,0 +1,10 @@
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\vesselyuji main\vesselyuji main\obj\Debug\vesselyuji main.csproj.AssemblyReference.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\vesselyuji main\vesselyuji main\obj\Debug\vesselyuji_main.Form1.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\vesselyuji main\vesselyuji main\obj\Debug\vesselyuji_main.Properties.Resources.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\vesselyuji main\vesselyuji main\obj\Debug\vesselyuji main.csproj.GenerateResource.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\vesselyuji main\vesselyuji main\obj\Debug\vesselyuji main.csproj.CoreCompileInputs.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\vesselyuji main\vesselyuji main\bin\Debug\vesselyuji main.exe.config
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\vesselyuji main\vesselyuji main\bin\Debug\vesselyuji main.exe
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\vesselyuji main\vesselyuji main\bin\Debug\vesselyuji main.pdb
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\vesselyuji main\vesselyuji main\obj\Debug\vesselyuji main.exe
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\vesselyuji main\vesselyuji main\obj\Debug\vesselyuji main.pdb

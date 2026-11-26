@@ -1,0 +1,17 @@
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Cinok\Cinok\bin\Debug\Cinok.exe.config
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Cinok\Cinok\bin\Debug\Cinok.exe
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Cinok\Cinok\bin\Debug\Cinok.pdb
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Cinok\Cinok\obj\Debug\Cinok.csproj.AssemblyReference.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Cinok\Cinok\obj\Debug\Cinok.Properties.Resources.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Cinok\Cinok\obj\Debug\Cinok.csproj.GenerateResource.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Cinok\Cinok\obj\Debug\Cinok.csproj.CoreCompileInputs.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Cinok\Cinok\obj\Debug\Cinok.exe
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Cinok\Cinok\obj\Debug\Cinok.pdb
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Cinok\Cinok\obj\Debug\Cinok.Arthur.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Cinok\Cinok\obj\Debug\Cinok.Form1.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Cinok\Cinok\obj\Debug\Cinok.Form2.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Cinok\Cinok\obj\Debug\Cinok.Form3.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Cinok\Cinok\obj\Debug\Cinok.Form4.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Cinok\Cinok\obj\Debug\Cinok.Form5.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Cinok\Cinok\obj\Debug\Cinok.Form6.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Cinok\Cinok\obj\Debug\Cinok.Form7.resources

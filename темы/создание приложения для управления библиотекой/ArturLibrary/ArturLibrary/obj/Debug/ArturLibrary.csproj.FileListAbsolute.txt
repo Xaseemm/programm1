@@ -1,0 +1,6 @@
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\ArturLibrary\ArturLibrary\bin\Debug\ArturLibrary.dll
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\ArturLibrary\ArturLibrary\bin\Debug\ArturLibrary.pdb
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\ArturLibrary\ArturLibrary\obj\Debug\ArturLibrary.csproj.AssemblyReference.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\ArturLibrary\ArturLibrary\obj\Debug\ArturLibrary.csproj.CoreCompileInputs.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\ArturLibrary\ArturLibrary\obj\Debug\ArturLibrary.dll
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\ArturLibrary\ArturLibrary\obj\Debug\ArturLibrary.pdb

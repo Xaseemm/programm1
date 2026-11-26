@@ -1,0 +1,62 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Security.Cryptography.X509Certificates;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace задание_по_вариантам
+{
+    class Tools
+    {
+        public string name;
+        public string material;
+
+
+        public void Ispolzovat() 
+        {
+            Console.WriteLine("Использовано");
+        }
+    }
+
+    class Hammer : Tools
+    {
+        public int ves;
+        public string tip;
+        public int dlina;
+        public void Ispolzovat(){
+            Console.WriteLine("Использован молоток "); 
+        }
+    }
+    class Screwdriver : Tools
+    {
+        public string size;
+        public string tipnacadki;
+        public string materialruchki;
+        public void Ispolzovat()
+        {
+            Console.WriteLine("Использован otvertka");
+        }
+        }
+
+
+    class ProgramArtur
+    {
+
+        static void Main(string[] args)
+
+        {
+            Tools ob1 = new Tools();
+            Hammer hammer = new Hammer();
+            Screwdriver otvertka = new Screwdriver();
+                Hammer molot = new Hammer();
+             
+                molot.Ispolzovat();
+                otvertka.Ispolzovat();
+                ob1.Ispolzovat();
+                
+            
+
+        }
+    }
+}
