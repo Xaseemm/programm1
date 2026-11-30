@@ -1,0 +1,10 @@
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\lb_3\lb_3\bin\Debug\lb_3.exe.config
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\lb_3\lb_3\bin\Debug\lb_3.exe
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\lb_3\lb_3\bin\Debug\lb_3.pdb
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\lb_3\lb_3\obj\Debug\lb_3.csproj.AssemblyReference.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\lb_3\lb_3\obj\Debug\lb_3.Form1.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\lb_3\lb_3\obj\Debug\lb_3.Properties.Resources.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\lb_3\lb_3\obj\Debug\lb_3.csproj.GenerateResource.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\lb_3\lb_3\obj\Debug\lb_3.csproj.CoreCompileInputs.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\lb_3\lb_3\obj\Debug\lb_3.exe
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\lb_3\lb_3\obj\Debug\lb_3.pdb
