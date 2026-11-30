@@ -1,0 +1,68 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\john rod\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8392FC52-F660-42ED-828A-0546593B8315}|john rod\\john rod.csproj|D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\john rod\\john rod\\shapesabstract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8392FC52-F660-42ED-828A-0546593B8315}|john rod\\john rod.csproj|solutionrelative:john rod\\shapesabstract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8392FC52-F660-42ED-828A-0546593B8315}|john rod\\john rod.csproj|D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\john rod\\john rod\\ishape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8392FC52-F660-42ED-828A-0546593B8315}|john rod\\john rod.csproj|solutionrelative:john rod\\ishape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{873151d0-cf2e-48cc-b4bf-ad0394f6a3c3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IShape.cs",
+              "DocumentMoniker": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\john rod\\john rod\\IShape.cs",
+              "RelativeDocumentMoniker": "john rod\\IShape.cs",
+              "ToolTip": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\john rod\\john rod\\IShape.cs",
+              "RelativeToolTip": "john rod\\IShape.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T09:42:17.436Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ShapesAbstract.cs",
+              "DocumentMoniker": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\john rod\\john rod\\ShapesAbstract.cs",
+              "RelativeDocumentMoniker": "john rod\\ShapesAbstract.cs",
+              "ToolTip": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\john rod\\john rod\\ShapesAbstract.cs",
+              "RelativeToolTip": "john rod\\ShapesAbstract.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T08:26:41.299Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\Animal form\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B704644-AD07-4BF9-9B10-C944371D3508}|Animal form\\Animal form.csproj|D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\Animal form\\animal form\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9B704644-AD07-4BF9-9B10-C944371D3508}|Animal form\\Animal form.csproj|solutionrelative:animal form\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B704644-AD07-4BF9-9B10-C944371D3508}|Animal form\\Animal form.csproj|D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\Animal form\\animal form\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B704644-AD07-4BF9-9B10-C944371D3508}|Animal form\\Animal form.csproj|solutionrelative:animal form\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B704644-AD07-4BF9-9B10-C944371D3508}|Animal form\\Animal form.csproj|D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\Animal form\\animal form\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B704644-AD07-4BF9-9B10-C944371D3508}|Animal form\\Animal form.csproj|solutionrelative:animal form\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B704644-AD07-4BF9-9B10-C944371D3508}|Animal form\\Animal form.csproj|D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\Animal form\\animal form\\cat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B704644-AD07-4BF9-9B10-C944371D3508}|Animal form\\Animal form.csproj|solutionrelative:animal form\\cat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B704644-AD07-4BF9-9B10-C944371D3508}|Animal form\\Animal form.csproj|D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\Animal form\\animal form\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B704644-AD07-4BF9-9B10-C944371D3508}|Animal form\\Animal form.csproj|solutionrelative:animal form\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{873151d0-cf2e-48cc-b4bf-ad0394f6a3c3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Cat.cs",
+              "DocumentMoniker": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\Animal form\\Animal form\\Cat.cs",
+              "RelativeDocumentMoniker": "Animal form\\Cat.cs",
+              "ToolTip": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\Animal form\\Animal form\\Cat.cs",
+              "RelativeToolTip": "Animal form\\Cat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T12:01:20.014Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dog.cs",
+              "DocumentMoniker": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\Animal form\\Animal form\\Dog.cs",
+              "RelativeDocumentMoniker": "Animal form\\Dog.cs",
+              "ToolTip": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\Animal form\\Animal form\\Dog.cs",
+              "RelativeToolTip": "Animal form\\Dog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T12:00:07.704Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Animal.cs",
+              "DocumentMoniker": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\Animal form\\Animal form\\Animal.cs",
+              "RelativeDocumentMoniker": "Animal form\\Animal.cs",
+              "ToolTip": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\Animal form\\Animal form\\Animal.cs",
+              "RelativeToolTip": "Animal form\\Animal.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T11:59:00.432Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\Animal form\\Animal form\\Form1.cs",
+              "RelativeDocumentMoniker": "Animal form\\Form1.cs",
+              "ToolTip": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\Animal form\\Animal form\\Form1.cs",
+              "RelativeToolTip": "Animal form\\Form1.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAEwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T11:36:45.086Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\Animal form\\Animal form\\Form1.cs",
+              "RelativeDocumentMoniker": "Animal form\\Form1.cs",
+              "ToolTip": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\Animal form\\Animal form\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Animal form\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T11:21:52.569Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
