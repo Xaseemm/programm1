@@ -1,0 +1,10 @@
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\lb3alt\lb3alt\obj\Debug\lb3alt.csproj.AssemblyReference.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\lb3alt\lb3alt\obj\Debug\lb3alt.Form1.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\lb3alt\lb3alt\obj\Debug\lb3alt.Properties.Resources.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\lb3alt\lb3alt\obj\Debug\lb3alt.csproj.GenerateResource.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\lb3alt\lb3alt\obj\Debug\lb3alt.csproj.CoreCompileInputs.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\lb3alt\lb3alt\bin\Debug\lb3alt.exe.config
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\lb3alt\lb3alt\bin\Debug\lb3alt.exe
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\lb3alt\lb3alt\bin\Debug\lb3alt.pdb
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\lb3alt\lb3alt\obj\Debug\lb3alt.exe
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\lb3alt\lb3alt\obj\Debug\lb3alt.pdb
