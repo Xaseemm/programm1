@@ -1,0 +1,10 @@
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Nasledovanie\Nasledovanie\bin\Debug\Nasledovanie.exe.config
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Nasledovanie\Nasledovanie\bin\Debug\Nasledovanie.exe
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Nasledovanie\Nasledovanie\bin\Debug\Nasledovanie.pdb
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Nasledovanie\Nasledovanie\obj\Debug\Nasledovanie.csproj.AssemblyReference.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Nasledovanie\Nasledovanie\obj\Debug\Nasledovanie.Form1.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Nasledovanie\Nasledovanie\obj\Debug\Nasledovanie.Properties.Resources.resources
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Nasledovanie\Nasledovanie\obj\Debug\Nasledovanie.csproj.GenerateResource.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Nasledovanie\Nasledovanie\obj\Debug\Nasledovanie.csproj.CoreCompileInputs.cache
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Nasledovanie\Nasledovanie\obj\Debug\Nasledovanie.exe
+D:\Artur KAzarv\темы\создание приложения для управления библиотекой\Nasledovanie\Nasledovanie\obj\Debug\Nasledovanie.pdb
