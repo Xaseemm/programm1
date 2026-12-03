@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\open.closed principal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D5F3625-6D03-4854-A247-AC0CC3DB45C2}|open.closed principal\\open.closed principal.csproj|d:\\artur kazarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\open.closed principal\\open.closed principal\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D5F3625-6D03-4854-A247-AC0CC3DB45C2}|open.closed principal\\open.closed principal.csproj|solutionrelative:open.closed principal\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D5F3625-6D03-4854-A247-AC0CC3DB45C2}|open.closed principal\\open.closed principal.csproj|d:\\artur kazarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\open.closed principal\\open.closed principal\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5D5F3625-6D03-4854-A247-AC0CC3DB45C2}|open.closed principal\\open.closed principal.csproj|solutionrelative:open.closed principal\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D5F3625-6D03-4854-A247-AC0CC3DB45C2}|open.closed principal\\open.closed principal.csproj|d:\\artur kazarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\open.closed principal\\open.closed principal\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D5F3625-6D03-4854-A247-AC0CC3DB45C2}|open.closed principal\\open.closed principal.csproj|solutionrelative:open.closed principal\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{873151d0-cf2e-48cc-b4bf-ad0394f6a3c3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\open.closed principal\\open.closed principal\\Form1.cs",
+              "RelativeDocumentMoniker": "open.closed principal\\Form1.cs",
+              "ToolTip": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\open.closed principal\\open.closed principal\\Form1.cs*",
+              "RelativeToolTip": "open.closed principal\\Form1.cs*",
+              "ViewState": "AgIAABAAAAAAAAAAAAAcwCAAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T10:25:28.001Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\open.closed principal\\open.closed principal\\Form1.cs",
+              "RelativeDocumentMoniker": "open.closed principal\\Form1.cs",
+              "ToolTip": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\open.closed principal\\open.closed principal\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "RelativeToolTip": "open.closed principal\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T10:18:05.19Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Models.cs",
+              "DocumentMoniker": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\open.closed principal\\open.closed principal\\Models.cs",
+              "RelativeDocumentMoniker": "open.closed principal\\Models.cs",
+              "ToolTip": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\open.closed principal\\open.closed principal\\Models.cs",
+              "RelativeToolTip": "open.closed principal\\Models.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAwwCIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T10:19:25.693Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

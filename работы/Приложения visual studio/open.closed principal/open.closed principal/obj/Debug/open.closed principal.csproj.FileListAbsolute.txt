@@ -1,0 +1,10 @@
+D:\Artur KAzarv\работы\Приложения visual studio\open.closed principal\open.closed principal\obj\Debug\open.closed principal.csproj.AssemblyReference.cache
+D:\Artur KAzarv\работы\Приложения visual studio\open.closed principal\open.closed principal\obj\Debug\open.closed_principal.Form1.resources
+D:\Artur KAzarv\работы\Приложения visual studio\open.closed principal\open.closed principal\obj\Debug\open.closed_principal.Properties.Resources.resources
+D:\Artur KAzarv\работы\Приложения visual studio\open.closed principal\open.closed principal\obj\Debug\open.closed principal.csproj.GenerateResource.cache
+D:\Artur KAzarv\работы\Приложения visual studio\open.closed principal\open.closed principal\obj\Debug\open.closed principal.csproj.CoreCompileInputs.cache
+D:\Artur KAzarv\работы\Приложения visual studio\open.closed principal\open.closed principal\bin\Debug\open.closed principal.exe.config
+D:\Artur KAzarv\работы\Приложения visual studio\open.closed principal\open.closed principal\bin\Debug\open.closed principal.exe
+D:\Artur KAzarv\работы\Приложения visual studio\open.closed principal\open.closed principal\bin\Debug\open.closed principal.pdb
+D:\Artur KAzarv\работы\Приложения visual studio\open.closed principal\open.closed principal\obj\Debug\open.closed principal.exe
+D:\Artur KAzarv\работы\Приложения visual studio\open.closed principal\open.closed principal\obj\Debug\open.closed principal.pdb

@@ -1,0 +1,10 @@
+D:\Artur KAzarv\работы\Приложения visual studio\RESPONSIBILITY PRINCIPLE\RESPONSIBILITY PRINCIPLE\bin\Debug\RESPONSIBILITY PRINCIPLE.exe.config
+D:\Artur KAzarv\работы\Приложения visual studio\RESPONSIBILITY PRINCIPLE\RESPONSIBILITY PRINCIPLE\bin\Debug\RESPONSIBILITY PRINCIPLE.exe
+D:\Artur KAzarv\работы\Приложения visual studio\RESPONSIBILITY PRINCIPLE\RESPONSIBILITY PRINCIPLE\bin\Debug\RESPONSIBILITY PRINCIPLE.pdb
+D:\Artur KAzarv\работы\Приложения visual studio\RESPONSIBILITY PRINCIPLE\RESPONSIBILITY PRINCIPLE\obj\Debug\RESPONSIBILITY PRINCIPLE.csproj.AssemblyReference.cache
+D:\Artur KAzarv\работы\Приложения visual studio\RESPONSIBILITY PRINCIPLE\RESPONSIBILITY PRINCIPLE\obj\Debug\RESPONSIBILITY_PRINCIPLE.Form1.resources
+D:\Artur KAzarv\работы\Приложения visual studio\RESPONSIBILITY PRINCIPLE\RESPONSIBILITY PRINCIPLE\obj\Debug\RESPONSIBILITY_PRINCIPLE.Properties.Resources.resources
+D:\Artur KAzarv\работы\Приложения visual studio\RESPONSIBILITY PRINCIPLE\RESPONSIBILITY PRINCIPLE\obj\Debug\RESPONSIBILITY PRINCIPLE.csproj.GenerateResource.cache
+D:\Artur KAzarv\работы\Приложения visual studio\RESPONSIBILITY PRINCIPLE\RESPONSIBILITY PRINCIPLE\obj\Debug\RESPONSIBILITY PRINCIPLE.csproj.CoreCompileInputs.cache
+D:\Artur KAzarv\работы\Приложения visual studio\RESPONSIBILITY PRINCIPLE\RESPONSIBILITY PRINCIPLE\obj\Debug\RESPONSIBILITY PRINCIPLE.exe
+D:\Artur KAzarv\работы\Приложения visual studio\RESPONSIBILITY PRINCIPLE\RESPONSIBILITY PRINCIPLE\obj\Debug\RESPONSIBILITY PRINCIPLE.pdb
