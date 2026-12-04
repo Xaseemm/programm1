@@ -1,0 +1,10 @@
+D:\Artur KAzarv\работы\Приложения visual studio\Razdelenie interfeicov\Razdelenie interfeicov\bin\Debug\Razdelenie interfeicov.exe.config
+D:\Artur KAzarv\работы\Приложения visual studio\Razdelenie interfeicov\Razdelenie interfeicov\bin\Debug\Razdelenie interfeicov.exe
+D:\Artur KAzarv\работы\Приложения visual studio\Razdelenie interfeicov\Razdelenie interfeicov\bin\Debug\Razdelenie interfeicov.pdb
+D:\Artur KAzarv\работы\Приложения visual studio\Razdelenie interfeicov\Razdelenie interfeicov\obj\Debug\Razdelenie interfeicov.csproj.AssemblyReference.cache
+D:\Artur KAzarv\работы\Приложения visual studio\Razdelenie interfeicov\Razdelenie interfeicov\obj\Debug\Razdelenie_interfeicov.Form1.resources
+D:\Artur KAzarv\работы\Приложения visual studio\Razdelenie interfeicov\Razdelenie interfeicov\obj\Debug\Razdelenie_interfeicov.Properties.Resources.resources
+D:\Artur KAzarv\работы\Приложения visual studio\Razdelenie interfeicov\Razdelenie interfeicov\obj\Debug\Razdelenie interfeicov.csproj.GenerateResource.cache
+D:\Artur KAzarv\работы\Приложения visual studio\Razdelenie interfeicov\Razdelenie interfeicov\obj\Debug\Razdelenie interfeicov.csproj.CoreCompileInputs.cache
+D:\Artur KAzarv\работы\Приложения visual studio\Razdelenie interfeicov\Razdelenie interfeicov\obj\Debug\Razdelenie interfeicov.exe
+D:\Artur KAzarv\работы\Приложения visual studio\Razdelenie interfeicov\Razdelenie interfeicov\obj\Debug\Razdelenie interfeicov.pdb

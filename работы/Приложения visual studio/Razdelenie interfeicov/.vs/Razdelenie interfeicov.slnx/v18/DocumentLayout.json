@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\Razdelenie interfeicov\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BE1D2AC1-3117-4EF1-BFFE-35DB49B320A6}|Razdelenie interfeicov\\Razdelenie interfeicov.csproj|d:\\artur kazarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\razdelenie interfeicov\\razdelenie interfeicov\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE1D2AC1-3117-4EF1-BFFE-35DB49B320A6}|Razdelenie interfeicov\\Razdelenie interfeicov.csproj|solutionrelative:razdelenie interfeicov\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE1D2AC1-3117-4EF1-BFFE-35DB49B320A6}|Razdelenie interfeicov\\Razdelenie interfeicov.csproj|d:\\artur kazarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\razdelenie interfeicov\\razdelenie interfeicov\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BE1D2AC1-3117-4EF1-BFFE-35DB49B320A6}|Razdelenie interfeicov\\Razdelenie interfeicov.csproj|solutionrelative:razdelenie interfeicov\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE1D2AC1-3117-4EF1-BFFE-35DB49B320A6}|Razdelenie interfeicov\\Razdelenie interfeicov.csproj|d:\\artur kazarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\razdelenie interfeicov\\razdelenie interfeicov\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE1D2AC1-3117-4EF1-BFFE-35DB49B320A6}|Razdelenie interfeicov\\Razdelenie interfeicov.csproj|solutionrelative:razdelenie interfeicov\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{873151d0-cf2e-48cc-b4bf-ad0394f6a3c3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Models.cs",
+              "DocumentMoniker": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\Razdelenie interfeicov\\Razdelenie interfeicov\\Models.cs",
+              "RelativeDocumentMoniker": "Razdelenie interfeicov\\Models.cs",
+              "ToolTip": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\Razdelenie interfeicov\\Razdelenie interfeicov\\Models.cs",
+              "RelativeToolTip": "Razdelenie interfeicov\\Models.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T07:55:09.117Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\Razdelenie interfeicov\\Razdelenie interfeicov\\Form1.cs",
+              "RelativeDocumentMoniker": "Razdelenie interfeicov\\Form1.cs",
+              "ToolTip": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\Razdelenie interfeicov\\Razdelenie interfeicov\\Form1.cs",
+              "RelativeToolTip": "Razdelenie interfeicov\\Form1.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAEwCEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T07:54:57.779Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\Razdelenie interfeicov\\Razdelenie interfeicov\\Form1.cs",
+              "RelativeDocumentMoniker": "Razdelenie interfeicov\\Form1.cs",
+              "ToolTip": "D:\\Artur KAzarv\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F visual studio\\Razdelenie interfeicov\\Razdelenie interfeicov\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Razdelenie interfeicov\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T07:52:55.04Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
