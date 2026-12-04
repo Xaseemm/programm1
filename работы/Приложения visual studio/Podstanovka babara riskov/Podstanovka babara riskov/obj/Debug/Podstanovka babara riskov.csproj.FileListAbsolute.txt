@@ -1,0 +1,10 @@
+D:\Artur KAzarv\работы\Приложения visual studio\Podstanovka babara riskov\Podstanovka babara riskov\bin\Debug\Podstanovka babara riskov.exe.config
+D:\Artur KAzarv\работы\Приложения visual studio\Podstanovka babara riskov\Podstanovka babara riskov\bin\Debug\Podstanovka babara riskov.exe
+D:\Artur KAzarv\работы\Приложения visual studio\Podstanovka babara riskov\Podstanovka babara riskov\bin\Debug\Podstanovka babara riskov.pdb
+D:\Artur KAzarv\работы\Приложения visual studio\Podstanovka babara riskov\Podstanovka babara riskov\obj\Debug\Podstanovka babara riskov.csproj.AssemblyReference.cache
+D:\Artur KAzarv\работы\Приложения visual studio\Podstanovka babara riskov\Podstanovka babara riskov\obj\Debug\Podstanovka_babara_riskov.Form1.resources
+D:\Artur KAzarv\работы\Приложения visual studio\Podstanovka babara riskov\Podstanovka babara riskov\obj\Debug\Podstanovka_babara_riskov.Properties.Resources.resources
+D:\Artur KAzarv\работы\Приложения visual studio\Podstanovka babara riskov\Podstanovka babara riskov\obj\Debug\Podstanovka babara riskov.csproj.GenerateResource.cache
+D:\Artur KAzarv\работы\Приложения visual studio\Podstanovka babara riskov\Podstanovka babara riskov\obj\Debug\Podstanovka babara riskov.csproj.CoreCompileInputs.cache
+D:\Artur KAzarv\работы\Приложения visual studio\Podstanovka babara riskov\Podstanovka babara riskov\obj\Debug\Podstanovka babara riskov.exe
+D:\Artur KAzarv\работы\Приложения visual studio\Podstanovka babara riskov\Podstanovka babara riskov\obj\Debug\Podstanovka babara riskov.pdb
